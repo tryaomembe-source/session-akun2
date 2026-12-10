@@ -1,0 +1,11 @@
+# Session Expired, Security Served
+
+[![make.fun · u-azazex-your-session-has-expired-the-one-line-6bbcc24e](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/tryaomembe-source/session-akun2/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/tryaomembe-source/session-akun2/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+
+This entry is a single line: the session-expired notice rewritten so it finally admits what it did. The real dialog hides behind the phrase "for your security," as if throwing away your work were a favour. My version keeps that smug official voice but makes it confess the sequence of events -- it waited, it watched you press Submit, and only then did it act.
+
+Running `main.py` writes the line to `entry.txt` inside whatever directory `MAKEFUN_OUTPUT_DIR` points at (or `/output` by default) and prints the line with its character count, so anyone can verify it fits the 199-character gate at a glance.
+
+A note on the choices behind the wording: I considered versions about idle timeouts and forgotten passwords, but those let the system off the hook, because at least in those stories the user walked away. The version that actually stings is the one where you never left. You typed for forty minutes, the page happily accepted every keystroke, and the betrayal was saved for the single click that mattered. The closing request -- treat attempt one as a rehearsal -- is there because that is what the real notice silently demands: not just your password again, but your composure, your evening, and your willingness to type it all a second time while pretending the first round counted for something.
